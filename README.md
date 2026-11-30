@@ -1,19 +1,20 @@
 # The Iron Veil
 
-An unofficial, grimdark fan-made field archive about Imperial Knights and the Assassinorum. The site presents a fictional war campaign through a field-archive interface: soot-dark panels, distressed textures, blood-red signal lighting, and original inline SVG character illustrations. Built with HTML, CSS, and vanilla JavaScript; no build tools or dependencies are required.
+An unofficial, grimdark fan-made field archive about a Freeblade, a Warlord, and the Assassinorum. The site presents a fictional war campaign through a field-archive interface: soot-dark panels, distressed textures, blood-red signal lighting, and original inline SVG character illustrations. Built with HTML, CSS, and vanilla JavaScript; no build tools or dependencies are required.
 
 ## What was built
 
 - **Landing page:** introduces the Iron Veil and its fictional campaign with a custom armored-knight illustration.
-- **Personnel archive:** displays four original character dossiers for Imperial Knights and Assassinorum operatives.
+- **Personnel archive:** displays four original character dossiers for a Freeblade, a Warlord, and Assassinorum operatives.
 - **Campaign tracker:** shows three mission objectives, updates campaign progress, and saves its state in the browser's local storage.
-- **Order creed:** closes the page with the shared purpose of the Knight house and the Assassinorum.
+- **Order creed:** closes the page with the shared purpose of the Freeblade, Warlord, and Assassinorum.
 - **Responsive layout:** adapts the archive, navigation, and campaign sections for smaller screens.
 - **Accessibility details:** includes a skip link, labelled controls, keyboard-friendly dossier dialogs, and reduced-motion support.
 
 ## Project files
 
 - `index.html` — page structure, content, and inline SVG illustrations.
+- `images/` — local SVG artwork for the hero and personnel dossiers.
 - `styles.css` — grimdark theme, responsive layout, and interactive visual states.
 - `script.js` — archive filtering and search, dossier dialogs, mobile navigation, and campaign progress.
 - `.github/workflows/pages.yml` — deploys the static site to GitHub Pages when changes are pushed to `main`.

@@ -65,7 +65,7 @@ h1, h2, p { margin-top: 0; }
 .art-sun { position: absolute; top: 110px; left: 23%; width: 315px; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 50% 45%, rgba(148, 48, 37, .28), rgba(76, 33, 28, .12) 48%, transparent 70%); }
 .art-ring { position: absolute; top: 92px; left: 20%; width: 340px; aspect-ratio: 1; border: 1px solid rgba(168, 102, 74, .17); border-radius: 50%; }
 .art-ring-two { top: 62px; left: 15%; width: 400px; border-style: dashed; opacity: .55; }
-.knight-illustration { position: absolute; z-index: 1; top: 21px; left: 0; width: 100%; height: 590px; filter: drop-shadow(0 8px 34px rgba(0, 0, 0, .35)); }
+.knight-illustration { position: absolute; z-index: 1; top: 21px; left: 0; width: 100%; height: 590px; object-fit: contain; filter: drop-shadow(0 8px 34px rgba(0, 0, 0, .35)); }
 .knight-shadow { fill: #0a0a09; }
 .knight-armor, .knight-torso { fill: #4c4942; }
 .knight-armor-light { fill: #756b59; }
@@ -119,8 +119,12 @@ h1, h2, p { margin-top: 0; }
 .card-art-grid { position: absolute; inset: 0; opacity: .34; background-image: linear-gradient(rgba(177, 150, 112, .045) 1px, transparent 1px), linear-gradient(90deg, rgba(177, 150, 112, .045) 1px, transparent 1px); background-size: 29px 29px; }
 .card-art-glow { position: absolute; top: 22px; left: 50%; width: 170px; aspect-ratio: 1; transform: translateX(-50%); border-radius: 50%; background: radial-gradient(circle, rgba(177, 129, 68, .2), transparent 68%); }
 .vindicare-art .card-art-glow, .eversor-art .card-art-glow { background: radial-gradient(circle, rgba(144, 56, 49, .24), transparent 68%); }
-.card-art svg { position: absolute; bottom: 0; left: 50%; width: 192px; height: 224px; transform: translateX(-50%); filter: drop-shadow(0 5px 16px rgba(0,0,0,.4)); transition: transform .35s ease; }
-.dossier-card:hover .card-art svg { transform: translateX(-50%) scale(1.045); }
+.card-art svg { display: none; }
+.dossier-image { position: absolute; z-index: 1; bottom: 0; left: 50%; width: 192px; height: 224px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 5px 16px rgba(0,0,0,.4)); transition: transform .35s ease; }
+.dossier-card:hover .dossier-image { transform: translateX(-50%) scale(1.045); }
+.photo-placeholder { position: absolute; z-index: 2; inset: 50% auto auto 50%; transform: translate(-50%, -50%); width: 150px; aspect-ratio: 4 / 3; display: grid; place-items: center; border: 1px solid rgba(196,166,106,.28); color: #94866b; background: radial-gradient(circle, rgba(196,166,106,.11), rgba(12,13,13,.8)); font: 8px var(--mono); letter-spacing: .08em; }
+.photo-image { position: absolute; z-index: 1; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(.82) contrast(1.06); transition: transform .35s ease, filter .35s ease; }
+.dossier-card:hover .photo-image { transform: scale(1.035); filter: saturate(1) contrast(1.06); }
 .art-tag, .art-index { position: absolute; bottom: 12px; color: #8e887b; font: 7px var(--mono); letter-spacing: .06em; }
 .art-tag { left: 11px; }
 .art-index { right: 11px; }
@@ -201,7 +205,7 @@ h1, h2, p { margin-top: 0; }
   .section-wrap, .campaign, .creed { padding-right: 7vw; padding-left: 7vw; }
   .dossier-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 17px; }
   .card-art { height: 260px; }
-  .card-art svg { width: 208px; height: 252px; }
+  .dossier-image { width: 208px; height: 252px; }
   .card-info { min-height: 148px; padding: 17px; }
   .campaign-coordinates { right: 7vw; }
 }
@@ -245,7 +249,7 @@ h1, h2, p { margin-top: 0; }
   .search-box { width: 100%; }
   .dossier-grid { gap: 10px; margin-top: 15px; }
   .card-art { height: clamp(145px, 45vw, 225px); }
-  .card-art svg { width: 96%; height: 96%; }
+  .dossier-image { width: 96%; height: 96%; }
   .art-tag, .art-index { bottom: 8px; font-size: 6px; }
   .art-tag { left: 7px; }
   .art-index { right: 7px; }

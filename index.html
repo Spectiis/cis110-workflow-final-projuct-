@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#11110f">
-    <meta name="description" content="A fan-made field archive of towering Imperial Knights and the silent agents of the Assassinorum.">
+    <meta name="description" content="A fan-made field archive of a Freeblade, a Warlord, and the silent agents of the Assassinorum.">
     <title>The Iron Veil — Field Archive</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -50,8 +50,8 @@
             <a class="text-link" href="#campaign">View active campaign <span aria-hidden="true">↓</span></a>
           </div>
           <div class="hero-stats" aria-label="Archive summary">
-            <div><strong>04</strong><span>Filed operatives</span></div>
-            <div><strong>02</strong><span>Orders represented</span></div>
+            <div><strong>08</strong><span>Filed records</span></div>
+            <div><strong>03</strong><span>Allegiances represented</span></div>
             <div><strong>01</strong><span>World to reclaim</span></div>
           </div>
         </div>
@@ -60,8 +60,8 @@
           <div class="art-sun"></div>
           <div class="art-ring art-ring-one"></div>
           <div class="art-ring art-ring-two"></div>
-          <div class="art-label art-label-top">HOUSE VANDREK <span>— OATHBOUND</span></div>
-          <svg class="knight-illustration" viewBox="0 0 500 650" fill="none" aria-hidden="true">
+          <div class="art-label art-label-top">FREEBLADE <span>— OATHBOUND</span></div>
+          <img class="knight-illustration" src="images/cerastes.svg" alt="" aria-hidden="true">
             <path class="knight-shadow" d="m129 592 60-50h160l52 50H129Z"/>
             <path class="knight-armor" d="m193 246 18-61 38-28 41 25 17 64-15 40h-84l-15-40Z"/>
             <path class="knight-armor-light" d="m249 157 41 25-17 64h-26v-89Z"/>
@@ -114,9 +114,12 @@
 
         <div class="archive-toolbar">
           <div class="filter-group" role="group" aria-label="Filter archive">
-            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All records <span>04</span></button>
-            <button class="filter-button" type="button" data-filter="knight" aria-pressed="false">Imperial Knights <span>02</span></button>
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All records <span>08</span></button>
+            <button class="filter-button" type="button" data-filter="freeblade" aria-pressed="false">Freeblade <span>01</span></button>
+            <button class="filter-button" type="button" data-filter="warlord" aria-pressed="false">Warlord <span>01</span></button>
             <button class="filter-button" type="button" data-filter="assassin" aria-pressed="false">Assassinorum <span>02</span></button>
+            <button class="filter-button" type="button" data-filter="photos" aria-pressed="false">My photos <span>02</span></button>
+            <button class="filter-button" type="button" data-filter="titan" aria-pressed="false">Other titans <span>02</span></button>
           </div>
           <label class="search-box">
             <span class="sr-only">Search personnel records</span>
@@ -128,10 +131,11 @@
         <p class="results-message" id="results-message" aria-live="polite"></p>
 
         <div class="dossier-grid" id="dossier-grid">
-          <article class="dossier-card knight-card" data-category="knight" data-search="cerastes paladin imperial knights house vandrek melee">
-            <button class="card-open" type="button" data-dossier="cerastes" aria-label="Open Cerastes, Knight Paladin dossier">
-              <span class="card-art paladin-art" aria-hidden="true">
+          <article class="dossier-card knight-card" data-category="freeblade" data-search="cerastes freeblade imperial knight oathbound melee">
+            <button class="card-open" type="button" data-dossier="cerastes" aria-label="Open Cerastes, Freeblade dossier">
+              <span class="card-art freeblade-art" aria-hidden="true">
                 <span class="card-art-grid"></span><span class="card-art-glow"></span>
+                <img class="dossier-image" src="images/cerastes.svg" alt="">
                 <svg viewBox="0 0 200 245" fill="none">
                   <path d="m71 67 11-27 18-13 21 13 10 28-8 18H79l-8-19Z" fill="#565247"/>
                   <path d="m100 27 21 13-9 28h-12V27Z" fill="#887b5b"/>
@@ -148,7 +152,7 @@
                 </svg>
                 <span class="art-tag">WALKER CLASS // 01</span><span class="art-index">A–01</span>
               </span>
-              <span class="card-info"><span class="card-type">IMPERIAL KNIGHTS <span>•</span> PALADIN</span><span class="card-title">CERASTES</span><span class="card-description">A towering oathkeeper built to hold the line when no one else can.</span><span class="card-footer"><span>HOUSE VANDREK</span><span class="card-arrow">↗</span></span></span>
+              <span class="card-info"><span class="card-type">FREEBLADE <span>•</span> OATHBOUND</span><span class="card-title">CERASTES</span><span class="card-description">A towering oathkeeper built to hold the line when no one else can.</span><span class="card-footer"><span>THE OATHBOUND</span><span class="card-arrow">↗</span></span></span>
             </button>
           </article>
 
@@ -156,6 +160,7 @@
             <button class="card-open" type="button" data-dossier="nyx" aria-label="Open Nyx Veyra, Vindicare operative dossier">
               <span class="card-art vindicare-art" aria-hidden="true">
                 <span class="card-art-grid"></span><span class="card-art-glow"></span>
+                <img class="dossier-image" src="images/nyx-veyra.svg" alt="">
                 <svg viewBox="0 0 200 245" fill="none">
                   <path d="m83 50 18-17 16 14-8 25H84l-1-22Z" fill="#555657"/>
                   <path d="m83 50 18-17-1 39H84l-1-22Z" fill="#77736a"/>
@@ -174,10 +179,11 @@
             </button>
           </article>
 
-          <article class="dossier-card knight-card" data-category="knight" data-search="mordane errant imperial knights house vandrek swift">
-            <button class="card-open" type="button" data-dossier="mordane" aria-label="Open Mordane, Knight Errant dossier">
-              <span class="card-art errant-art" aria-hidden="true">
+          <article class="dossier-card knight-card" data-category="warlord" data-search="mordane warlord imperial knight commander swift">
+            <button class="card-open" type="button" data-dossier="mordane" aria-label="Open Mordane, Warlord dossier">
+              <span class="card-art warlord-art" aria-hidden="true">
                 <span class="card-art-grid"></span><span class="card-art-glow"></span>
+                <img class="dossier-image" src="images/mordane.svg" alt="">
                 <svg viewBox="0 0 200 245" fill="none">
                   <path d="m75 65 11-28 16-12 20 13 9 28-8 18H83l-8-19Z" fill="#504944"/>
                   <path d="m102 25 20 13-9 29h-11V25Z" fill="#7c6d60"/>
@@ -194,7 +200,7 @@
                 </svg>
                 <span class="art-tag">WALKER CLASS // 03</span><span class="art-index">A–03</span>
               </span>
-              <span class="card-info"><span class="card-type">IMPERIAL KNIGHTS <span>•</span> ERRANT</span><span class="card-title">MORDANE</span><span class="card-description">A swift, relentless lance in the darkness of a burning warzone.</span><span class="card-footer"><span>HOUSE VANDREK</span><span class="card-arrow">↗</span></span></span>
+              <span class="card-info"><span class="card-type">WARLORD <span>•</span> KNIGHT COMMANDER</span><span class="card-title">MORDANE</span><span class="card-description">A swift, relentless lance in the darkness of a burning warzone.</span><span class="card-footer"><span>THE COUNTERSTRIKE</span><span class="card-arrow">↗</span></span></span>
             </button>
           </article>
 
@@ -202,6 +208,7 @@
             <button class="card-open" type="button" data-dossier="seraphine" aria-label="Open Seraphine Korv, Eversor operative dossier">
               <span class="card-art eversor-art" aria-hidden="true">
                 <span class="card-art-grid"></span><span class="card-art-glow"></span>
+                <img class="dossier-image" src="images/seraphine-korv.svg" alt="">
                 <svg viewBox="0 0 200 245" fill="none">
                   <path d="m81 49 19-17 17 15-7 26H84l-3-24Z" fill="#513d3d"/>
                   <path d="m100 32 17 15-7 26h-10V32Z" fill="#7a5952"/>
@@ -220,6 +227,50 @@
               <span class="card-info"><span class="card-type">ASSASSINORUM <span>•</span> EVERSOR</span><span class="card-title">SERAPHINE KORV</span><span class="card-description">Released only when a mission has one acceptable ending.</span><span class="card-footer"><span>THE VEILED HAND</span><span class="card-arrow">↗</span></span></span>
             </button>
           </article>
+
+          <article class="dossier-card photo-card" data-category="photos" data-search="my photos personal gallery field photo">
+            <button class="card-open" type="button" data-dossier="personal-photo-1" aria-label="Open personal photo 1">
+              <span class="card-art photo-art" aria-hidden="true">
+                <span class="card-art-grid"></span><span class="card-art-glow"></span>
+                <img class="photo-image" src="images/ai-gene/Gemini_Generated_Image_hnrc.jpg" alt="">
+                <span class="art-tag">MY ARCHIVE // 01</span><span class="art-index">P–01</span>
+              </span>
+              <span class="card-info"><span class="card-type">MY PHOTOS <span>•</span> AI-GENERATED RECORD</span><span class="card-title">WH40K 1</span><span class="card-description">An AI-generated Warhammer 40,000 battle scene.</span><span class="card-footer"><span>PERSONAL ARCHIVE</span><span class="card-arrow">↗</span></span></span>
+            </button>
+          </article>
+
+          <article class="dossier-card photo-card" data-category="photos" data-search="my photos personal gallery field photo">
+            <button class="card-open" type="button" data-dossier="personal-photo-2" aria-label="Open personal photo 2">
+              <span class="card-art photo-art" aria-hidden="true">
+                <span class="card-art-grid"></span><span class="card-art-glow"></span>
+                <img class="photo-image" src="images/ai-gene/Gemini_Generated_Image_adp5rsadp5rsadp5.jpg" alt="">
+                <span class="art-tag">MY ARCHIVE // 02</span><span class="art-index">P–02</span>
+              </span>
+              <span class="card-info"><span class="card-type">MY PHOTOS <span>•</span> AI-GENERATED RECORD</span><span class="card-title">WH40K 2</span><span class="card-description">A second AI-generated Warhammer 40,000 battle scene.</span><span class="card-footer"><span>PERSONAL ARCHIVE</span><span class="card-arrow">↗</span></span></span>
+            </button>
+          </article>
+
+          <article class="dossier-card titan-card" data-category="titan" data-search="titan war engine reaver god machine">
+            <button class="card-open" type="button" data-dossier="reaver-titan" aria-label="Open Reaver Titan dossier">
+              <span class="card-art titan-art" aria-hidden="true">
+                <span class="card-art-grid"></span><span class="card-art-glow"></span>
+                <img class="dossier-image" src="images/titan-placeholder.svg" alt="">
+                <span class="art-tag">GOD ENGINE // 05</span><span class="art-index">T–01</span>
+              </span>
+              <span class="card-info"><span class="card-type">OTHER TITANS <span>•</span> WAR ENGINE</span><span class="card-title">REAVER TITAN</span><span class="card-description">A heavy frontline engine built for direct assault and close-range devastation.</span><span class="card-footer"><span>TITANIC ARCHIVE</span><span class="card-arrow">↗</span></span></span>
+            </button>
+          </article>
+
+          <article class="dossier-card titan-card" data-category="titan" data-search="titan war engine warlord god machine">
+            <button class="card-open" type="button" data-dossier="warlord-titan" aria-label="Open Warlord Titan dossier">
+              <span class="card-art titan-art" aria-hidden="true">
+                <span class="card-art-grid"></span><span class="card-art-glow"></span>
+                <img class="dossier-image" src="images/titan-placeholder.svg" alt="">
+                <span class="art-tag">GOD ENGINE // 06</span><span class="art-index">T–02</span>
+              </span>
+              <span class="card-info"><span class="card-type">OTHER TITANS <span>•</span> WAR ENGINE</span><span class="card-title">WARLORD TITAN</span><span class="card-description">A towering command engine whose weapons dominate the field at range.</span><span class="card-footer"><span>TITANIC ARCHIVE</span><span class="card-arrow">↗</span></span></span>
+            </button>
+          </article>
         </div>
         <p class="empty-state" id="empty-state" hidden>No records match that search. Adjust your filters and try again.</p>
       </section>
@@ -228,7 +279,7 @@
         <div class="campaign-text">
           <p class="eyebrow section-eyebrow">02 — Active theater <span class="campaign-live"><span class="live-dot"></span> TRANSMITTING</span></p>
           <h2 id="campaign-title">THE <span>GREYFALL</span><br>INCURSION</h2>
-          <p class="campaign-description">A distress signal. A broken defense line. Beneath the ash, something ancient is waking. House Vandrek has answered the call. The Veiled Hand is already there.</p>
+          <p class="campaign-description">A distress signal. A broken defense line. Beneath the ash, something ancient is waking. A Freeblade has answered the call; a Warlord commands the counterstrike. The Veiled Hand is already there.</p>
           <div class="campaign-meta"><span><span class="meta-label">THEATER</span> Karthax Prime</span><span><span class="meta-label">THREAT INDEX</span> ELEVATED</span></div>
         </div>
         <div class="campaign-objective">
@@ -247,8 +298,8 @@
         <div class="creed-sigil" aria-hidden="true">
           <svg viewBox="0 0 80 80" fill="none"><path d="M40 5 66 16v21c0 17-10 29-26 38C24 66 14 54 14 37V16L40 5Z" stroke="currentColor" stroke-width="1.5"/><path d="m40 20 5 14h15L48 43l5 14-13-9-13 9 5-14-12-9h15l5-14Z" fill="currentColor"/><path d="M9 10 40 1l31 9M9 70l31 9 31-9" stroke="currentColor" stroke-opacity=".5"/></svg>
         </div>
-        <div><p class="eyebrow section-eyebrow">03 — One throne. Two instruments.</p><h2>A VOW MADE<br><span>IN THE DARK.</span></h2></div>
-        <div class="creed-copy"><p>The Knight houses bring the Emperor's judgment in the shape of iron. The Assassinorum brings it in silence. Different instruments. One unbroken purpose.</p><p class="creed-signature">— Excerpt from the Vandrek oath-scroll</p></div>
+        <div><p class="eyebrow section-eyebrow">03 — One throne. Three instruments.</p><h2>A VOW MADE<br><span>IN THE DARK.</span></h2></div>
+        <div class="creed-copy"><p>The Freeblade brings the Emperor's judgment in the shape of iron. The Warlord directs the charge. The Assassinorum brings it in silence. Different instruments. One unbroken purpose.</p><p class="creed-signature">— Excerpt from the Greyfall campaign record</p></div>
       </section>
     </main>
 

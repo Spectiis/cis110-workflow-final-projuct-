@@ -1,10 +1,10 @@
 const records = {
   cerastes: {
     name: "CERASTES",
-    category: "IMPERIAL KNIGHTS — HOUSE VANDREK",
-    role: "KNIGHT PALADIN // WALKER CLASS 01",
+    category: "FREEBLADE — OATHBOUND",
+    role: "FREEBLADE // WALKER CLASS 01",
     callsign: "THE OATHKEEPER",
-    description: "A towering engine of war, Cerastes holds the eastern causeway while the evacuees escape. Its reactor burns bright; its pilot's vow burns brighter. In the thick of the Greyfall fighting, the Paladin is the shield behind which a world still stands."
+    description: "A towering engine of war, Cerastes holds the eastern causeway while the evacuees escape. Its reactor burns bright; its pilot's vow burns brighter. In the thick of the Greyfall fighting, the Freeblade is the shield behind which a world still stands."
   },
   nyx: {
     name: "NYX VEYRA",
@@ -15,10 +15,10 @@ const records = {
   },
   mordane: {
     name: "MORDANE",
-    category: "IMPERIAL KNIGHTS — HOUSE VANDREK",
-    role: "KNIGHT ERRANT // WALKER CLASS 03",
+    category: "WARLORD — KNIGHT COMMANDER",
+    role: "WARLORD // WALKER CLASS 03",
     callsign: "THE ASHEN LANCE",
-    description: "Where Cerastes is a wall, Mordane is the breach. This Errant moves through the wreckage at impossible speed, taking the fight directly to the enemy. Its pilot has never broken a charge—and has never needed to."
+    description: "Where Cerastes is a wall, Mordane is the breach. This Warlord moves through the wreckage at impossible speed, taking the fight directly to the enemy. Its pilot has never broken a charge—and has never needed to."
   },
   seraphine: {
     name: "SERAPHINE KORV",
@@ -26,6 +26,34 @@ const records = {
     role: "EVERSOR // EXECUTOR CLASS 04",
     callsign: "THE FINAL MEASURE",
     description: "Korv is deployed when subtlety has run its course. Behind the sealed helm is an operative held in check by training, ritual, and a single unbreakable directive. Her presence means the order has been given—and the reckoning has begun."
+  },
+  "personal-photo-1": {
+    name: "WH40K 1",
+    category: "MY PHOTOS — AI-GENERATED RECORD",
+    role: "PERSONAL // IMAGE SLOT 01",
+    callsign: "YOUR ARCHIVE",
+    description: "An AI-generated Warhammer 40,000 battle scene."
+  },
+  "personal-photo-2": {
+    name: "WH40K 2",
+    category: "MY PHOTOS — AI-GENERATED RECORD",
+    role: "PERSONAL // IMAGE SLOT 02",
+    callsign: "YOUR ARCHIVE",
+    description: "A second AI-generated Warhammer 40,000 battle scene."
+  },
+  "reaver-titan": {
+    name: "REAVER TITAN",
+    category: "OTHER TITANS — WAR ENGINE",
+    role: "GOD ENGINE // CLASS 05",
+    callsign: "THE BREAKER",
+    description: "A Reaver-class Titan is a fast, aggressive war engine optimized for shock assault and close-range firepower."
+  },
+  "warlord-titan": {
+    name: "WARLORD TITAN",
+    category: "OTHER TITANS — WAR ENGINE",
+    role: "GOD ENGINE // CLASS 06",
+    callsign: "THE BATTLE STANDARD",
+    description: "A Warlord-class Titan is a dominant command and fire-support platform, able to reshape an entire battlefield."
   }
 };
 
