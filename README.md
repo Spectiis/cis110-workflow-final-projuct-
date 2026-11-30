@@ -46,6 +46,8 @@ The website files and deployment workflow are in the GitHub repository. To publi
 4. Choose **Run workflow**, select the `main` branch, and start the workflow.
 5. When the run succeeds, visit [https://spectiis.github.io/cis110-workflow-final-projuct-/](https://spectiis.github.io/cis110-workflow-final-projuct-/).
 
+No custom domain is needed. GitHub Pages provides the `github.io` address above; leave the **Custom domain** setting empty.
+
 The workflow is configured to deploy on pushes to `main`. If a push does not start a run, start it manually from the Actions tab as described above.
 
 ## Credits
