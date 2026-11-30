@@ -38,7 +38,15 @@ Then visit `http://localhost:8000`.
 
 ## Publish with GitHub Pages
 
-In the repository's **Settings → Pages**, set the build and deployment source to **GitHub Actions**. The workflow in [`.github/workflows/pages.yml`](.github/workflows/pages.yml) then deploys the site when changes are pushed to `main`; it can also be started manually from the Actions tab.
+The website files and deployment workflow are in the GitHub repository. To publish the first version:
+
+1. Open the repository's [Pages settings](https://github.com/Spectiis/cis110-workflow-final-projuct-/settings/pages).
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Open the repository's **Actions** tab and select **Deploy field archive to GitHub Pages**.
+4. Choose **Run workflow**, select the `main` branch, and start the workflow.
+5. When the run succeeds, visit [https://spectiis.github.io/cis110-workflow-final-projuct-/](https://spectiis.github.io/cis110-workflow-final-projuct-/).
+
+The workflow is configured to deploy on pushes to `main`. If a push does not start a run, start it manually from the Actions tab as described above.
 
 ## Credits
 
